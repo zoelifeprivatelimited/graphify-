@@ -1,0 +1,705 @@
+{
+  "skills": {
+    "brand-monitoring": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "7f56b8ef45099eb164fa9dc1497f2c39596bea2f633897bea84547c5e7981332",
+      "skillPath": "brand-monitoring/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "competitive-pricing-strategy": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "d5c5b3162275a4753a285cb7b8b7bc73a15183c8777c1ab24a71d94bae2cb95e",
+      "skillPath": "competitive-pricing-strategy/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "competitor-price-analysis": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "526354820320bbeca7ec9e25e0816937a1a436b7b0de9625062d83422f8cb250",
+      "skillPath": "competitor-price-analysis/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "competitor-price-tracker": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "100c617ed1ba176f3fd687319c197642b129fab51e03fa9ad6b687741c1e5c0c",
+      "skillPath": "competitor-price-tracker/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "cross-border-ecommerce": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "d42a588deb7d1f8657772c6e8575aeeb635250380474f1a2b632c54cc664526e",
+      "skillPath": "cross-border-ecommerce/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "dropshipping-product-research": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "2aa4113470215aecf55e8e75c90a38009f62cb63aa2807d38b984b75d17fe39e",
+      "skillPath": "dropshipping-product-research/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "dynamic-pricing-ecommerce": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "22c08b45f166fce71d029f24a7339381c6730a759a3df132ae1f14b54d87e1d9",
+      "skillPath": "dynamic-pricing-ecommerce/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-branding": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "59864d05299a67ea5772724099cca6869aeafda512eef8ab3c7d7085cf926740",
+      "skillPath": "ecommerce-branding/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-business-plan": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "812d041bdfb8358e1870579ab85f0c191efd74c8db5b12a67fd5144455cc6ee4",
+      "skillPath": "ecommerce-business-plan/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-checkout-optimization": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "89268be2e5997eab18c064f7f18703acc480e2446890e5353aeaa1daa37d1dc6",
+      "skillPath": "ecommerce-checkout-optimization/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-competitor-analysis": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "654c18e74091188dba371ff06e7d36b8a132ec3b8c68556a0e0e81607a5698d0",
+      "skillPath": "ecommerce-competitor-analysis/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-content-marketing": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "f20024338688e526d73c9d0fd0c9f7efa3c7b1a452b31e36be9db1d22e444318",
+      "skillPath": "ecommerce-content-marketing/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-email-marketing-builder": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "cadf7068d4a935eebb150cbce7baef34d9d1bb5fc7e24e56d459d2eba0960b9e",
+      "skillPath": "ecommerce-email-marketing-builder/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-growth-strategy": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "5ce50d713f6b97ccf6b565e561f1266e20a01251dbdc2a01bc44806d78d2cff8",
+      "skillPath": "ecommerce-growth-strategy/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-keyword-research": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "06eb275e962ed2733db7a3543ec4305af04832e14c9d51c3e42580971295ce6b",
+      "skillPath": "ecommerce-keyword-research/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-landing-page": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "ab0fe96d6afade5226c2e6c03fa39defc30941f0b54fef07b19649aa6c48a21e",
+      "skillPath": "ecommerce-landing-page/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-marketing-strategy-builder": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "67e36f86f5c6ff798feffc8fcacb1da6022b53cdd6697eaafabb76699e5651f1",
+      "skillPath": "ecommerce-marketing-strategy-builder/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-personalization": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "5de20011e0574783f60fd3696f93919cfbeb85b55fe8d3cb6b7608fafd6ac3d8",
+      "skillPath": "ecommerce-personalization/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-ppc-strategy-planner": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "8ee7afb6726d7515e340cb1bb8b7c32f59f59f3b4621ee66cc96d007df38fbf3",
+      "skillPath": "ecommerce-ppc-strategy-planner/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-returns-management": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "af964a0867d76fca37f8996bcc35f22de9f81a8bb84278c42658c9250ce1cc7d",
+      "skillPath": "ecommerce-returns-management/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-shipping-rates": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "b6bfffb4bc178835f9003356c427cd5bd8722b5db86cf8ff6d1ea8d5e685d75f",
+      "skillPath": "ecommerce-shipping-rates/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-social-media-marketing": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "852384c63cd16f3cd8b0b017c3a541cc3d28906aa84fe96ec4da784ab9dd92ce",
+      "skillPath": "ecommerce-social-media-marketing/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-advertising": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "499e00bed4a87c06f84b644420376dd43881e56d471cdf427fe1624edc730ce3",
+      "skillPath": "etsy-advertising/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-competitor-analysis": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "4813c46f44ac3c30643829dc0d6bb224b8a09698fee501b3c9cda30ff13e6ac7",
+      "skillPath": "etsy-competitor-analysis/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-custom-orders": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "7c555f06658a3c0698d47384f8ff77833029a3fd2f7aa7098c17907fd93494a0",
+      "skillPath": "etsy-custom-orders/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-digital-products": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "beccbf9470c0a967a006d4119df0e65621d648a942ecc0bb0b297fd5c7a5c84f",
+      "skillPath": "etsy-digital-products/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-keyword-research": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "8451535c8c674536339551f30d1d6b08f06961a7a72f45ebe635df4db32b7811",
+      "skillPath": "etsy-keyword-research/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-listing-photography": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "3621458b135d75f7597ff4b3218b69a282c3f2a7e41309dc697c9fd52fd45943",
+      "skillPath": "etsy-listing-photography/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-multi-shop": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "eb209404b495d196c5834f3c49abfb7fdf48ecbd11814958ffe30056806d792f",
+      "skillPath": "etsy-multi-shop/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-offsite-ads": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "ba25e1189303256dadbdd7998d1b73239f45c3fd1688c04ba05084a48e4804b5",
+      "skillPath": "etsy-offsite-ads/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-pricing-strategy": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "ff2ad28bacafbba769ebca58c37c58bf9d785f8a40120bb5c44363fdc810c8d5",
+      "skillPath": "etsy-pricing-strategy/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-print-on-demand": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "eb7dba5bcfbe56d02cf64f2ddf76702e8a5bbaad3b14eec6e4f7853794fa839e",
+      "skillPath": "etsy-print-on-demand/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-product-description": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "56d045489978250af4aebf6623634f58184a0bcacf5ba89feab8a3070cc9ed39",
+      "skillPath": "etsy-product-description/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-review-strategy": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "eed3b9ab8533bc1da3a5e9342fd0df0c73ab7636983c5d247276f8b5ab312c0a",
+      "skillPath": "etsy-review-strategy/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-seasonal-strategy": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "e5e971ceda71ac385cfd52211d811fa8060475dffe6141cbb3567e4ff2f5193f",
+      "skillPath": "etsy-seasonal-strategy/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-seo": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "98b9cd61df8235ec8a7053238b7ad84ab88c31f4c43c2cc763193e0a13b9e9a5",
+      "skillPath": "etsy-seo/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-seo-tags": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "59bddbb0ce5ed3b2838ee788c2b702aa603b66ed8e6e49257e167536d85fcce7",
+      "skillPath": "etsy-seo-tags/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-shipping-strategy": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "d3aebf1daad25c3295689c1ed12eef21cf88f7fffbd72c2f5f4b9f5838ebcc87",
+      "skillPath": "etsy-shipping-strategy/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-shop-analytics": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "9b7f1e123210fcea8362eac3eb032699513903ff39ba4e851da2c34720fd2e9e",
+      "skillPath": "etsy-shop-analytics/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-shop-branding": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "99a6e2453e642be839f3e32f91689fe0f9722ba350036b78e14d8992a56acbe0",
+      "skillPath": "etsy-shop-branding/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-shop-setup": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "d1a65010c1f6e58d07655bf70f04cd8a6d3663f1416e2a0b7e3bda0bb88f97ba",
+      "skillPath": "etsy-shop-setup/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-social-media-marketing": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "c9c578f2c086b34420e97bc16d0a9bc431e5f354b10560ca0eb84253269640c1",
+      "skillPath": "etsy-social-media-marketing/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "etsy-star-seller": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "51234812537b15bb8845980ca3b9f9fbdae04751e3a4b0cc768fd3a562d75f5b",
+      "skillPath": "etsy-star-seller/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "google-shopping-optimization": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "3d8a38b0f323667858779aadcb8504e5d8ce0e7274eb3d39da123b772592ae3a",
+      "skillPath": "google-shopping-optimization/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "market-gap-analysis": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "bfa395ab7eecd1cf0a6ba26d795e3b157af839bdfe0179cd6b64e4b8b19aa119",
+      "skillPath": "market-gap-analysis/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "price-optimization-tool": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "20e54bdacf668fd9de67a4ced311d81f61980643504029bcc93d1b6d45640441",
+      "skillPath": "price-optimization-tool/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "product-description-generator": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "204671f84071000507b230894db40e87982a16739b0aef190f9f48405dca5e48",
+      "skillPath": "product-description-generator/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "product-launch-strategy": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "12c31bb14d68451ea23f74967da945644c7b65614d487d2866cf7b058e3bb2b4",
+      "skillPath": "product-launch-strategy/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "product-page-seo": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "19b98a2bcff23ba8559af4ec02e6203b8c86d81a3f52bb6bbfeeb6796f18bbcb",
+      "skillPath": "product-page-seo/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "product-review-analysis": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "68e01e340688bdb31761f92d362c8cc3c71d6415602953b97713b4a631eb4a4b",
+      "skillPath": "product-review-analysis/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "product-title-optimization": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "cbc5ad440a1f97c7a532ac411656dee6ed249a50e13f4f8106c0be668b47f683",
+      "skillPath": "product-title-optimization/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "review-monitoring": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "2eb0c7cb43a3a70980d54d8d301dd1c21eb393e449de8cfbb849a6af526af47f",
+      "skillPath": "review-monitoring/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "sales-tracking-tool": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "790c6ddb2f2f9405fd19f568c3ebf60ae0771655ab326023f1df10b9b9fa82a8",
+      "skillPath": "sales-tracking-tool/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-app-recommendations": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "6cac02d8eece4f370462035fbdbb936dbf17d6c710cd464f1eee2d28b8e88a63",
+      "skillPath": "shopify-app-recommendations/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-blog-strategy": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "00471e34488f689a8f30a073c274756ee5ff21da3aea2b491168069adf812aa3",
+      "skillPath": "shopify-blog-strategy/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-cart-abandonment": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "5c0bc2350340ef9e3edefa76bc009ccef74e2c940f16502de06d821977ece623",
+      "skillPath": "shopify-cart-abandonment/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-checkout-customization": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "2cf9efa9bf0aca6cf1be2fd7b66c60c4c6be98c3125f67a5b1426d8075956d37",
+      "skillPath": "shopify-checkout-customization/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-dropshipping": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "742eb5feb7b79afa8741ea2f0f513d9e9a498d6beb3f0bf7f32de929e792d5e3",
+      "skillPath": "shopify-dropshipping/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-email-flows": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "d4e07108bd99e9653db78e80bdb66936177fb04338fa043e368cc83d7c4510d7",
+      "skillPath": "shopify-email-flows/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-facebook-instagram-shop": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "067dd7fb44c26d58d1ca08e9e4e8710d8b2afef0162d1f0230c1dee4162849cd",
+      "skillPath": "shopify-facebook-instagram-shop/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-google-channel": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "acedbfb503ee84394a33016eb290ceaca5e012fd5dd2586d5d94c2cb81856b5b",
+      "skillPath": "shopify-google-channel/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-international": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "fe8e84ab507d0a27554abf57cb15c4d43e9983311e1e4417babd830e0f277fca",
+      "skillPath": "shopify-international/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-inventory-management": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "96985937eb500cdd488c7fef3e3776a93bc56fb41a36e0237b4fde4ebe3e7b58",
+      "skillPath": "shopify-inventory-management/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-landing-page-builder": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "02195165a69978f0047b67bf0a75d7c4cd48d0e0299de64d98006527e581381c",
+      "skillPath": "shopify-landing-page-builder/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-loyalty-program": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "362c46b95414bf07a2c8af57eb51aee58852227e2f44be85b74440b2cd7a3de8",
+      "skillPath": "shopify-loyalty-program/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-marketing": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "64efa607689f2dd46be4f7d1430c94962138254c052c69a76503188cadbe9730",
+      "skillPath": "shopify-marketing/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-migration": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "cee5fb70ccd7dc48acc71da3845af3f1a740a79bc74d0916ffff37d918d025da",
+      "skillPath": "shopify-migration/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-product-photography-guide": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "ed48459afdf6675e9b029b83b676feb846e5bcb856fcf4673e80db344330ead2",
+      "skillPath": "shopify-product-photography-guide/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-speed-optimization": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "62a2e9de1fa001c728ed590ea37f77b28d22271276e3f8c14c8f07cf0a7e87c7",
+      "skillPath": "shopify-speed-optimization/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-subscription-setup": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "58690dd2e5c2a93b51ab7b824587ab9cf8042eecdcb163a56e21f550ab35c648",
+      "skillPath": "shopify-subscription-setup/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-tax-compliance": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "772520cb665a6f03ceda9ad59fdfece402e3b86462343b9cba5009080ca10d07",
+      "skillPath": "shopify-tax-compliance/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-theme-optimization": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "ab644c07ed1fab9d2d663fdb634d80d30b5e3adca38ffd64e52be1b26dc661e6",
+      "skillPath": "shopify-theme-optimization/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-upsell-cross-sell": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "88ea014d11b1e0da7ce457984a42821fdb0233b2392e9e11275a7a2919bb1862",
+      "skillPath": "shopify-upsell-cross-sell/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "shopify-wholesale-channel": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "d6339ae4a06ee0686e59464e573e1f9242f5edf2d7033fa7c8086e0063b1cb64",
+      "skillPath": "shopify-wholesale-channel/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "social-media-monitor": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "cf6be64df57bd13afef1a26072f3230f7d92bc839eb26cf106bf64fe43e44b64",
+      "skillPath": "social-media-monitor/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-creator-marketplace": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "e388728fa6f2d02fef83cd2060e4c4afe99cf28020f5751b349f463a5305a5c4",
+      "skillPath": "tiktok-creator-marketplace/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-influencer-marketing": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "120f673ef85cae168dcad95e2c887fd5c837ac9800ec0f4a8298e7dfcb788631",
+      "skillPath": "tiktok-influencer-marketing/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-ads": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "23aa28983fa9f6f450f17fc4ef82d24c535dc5b9ad2b05ef7ce1ab98d45fe61d",
+      "skillPath": "tiktok-shop-ads/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-affiliate-program": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "a152b090494bfd03cd8a99a96d8e2ad8ac0bea8c5e99e87c90388668a917aa40",
+      "skillPath": "tiktok-shop-affiliate-program/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-analytics": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "e5c34c5eda6beb7c8aba76da3c40b266f4862492b221c5a9d84159797297fc54",
+      "skillPath": "tiktok-shop-analytics/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-branding": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "a1508f8d1af43490752143df1a58d07e5362bf4a286178752fd8936ce06c3d53",
+      "skillPath": "tiktok-shop-branding/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-compliance": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "e8fc8fd745bb853501cb7acac537d92c2b7e92a981362ea82ff4e7197d14a8cf",
+      "skillPath": "tiktok-shop-compliance/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-content-strategy": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "8de083a22bdd781b1bccd7dd23419891c3a3562ead2f321f369e67681d9ab95a",
+      "skillPath": "tiktok-shop-content-strategy/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-conversion": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "8369c6fbfd447f9a1bdcec3d956cd5bf381f6eaff7fa38ed7aa869ef40360cf4",
+      "skillPath": "tiktok-shop-conversion/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-creator-management": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "eee597c073d83ca6650e9441dacbfbc52bd0f0ea22aa40c2c134fb9651772824",
+      "skillPath": "tiktok-shop-creator-management/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-cross-border": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "c5527c2ead1b6826dc56c6ad4b8b22a7fd135044d300845e7b5af5256e705917",
+      "skillPath": "tiktok-shop-cross-border/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-customer-service": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "f4860fd5aefa4a341fe7a21ff3c209fcd0649be3c4bf9dec24433bcf54b3fa69",
+      "skillPath": "tiktok-shop-customer-service/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-fulfillment": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "29cf3abbe55642fcbb985fa45cb67026703f3e62d35ea1e6ecd5128aab08c956",
+      "skillPath": "tiktok-shop-fulfillment/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-inventory": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "4d8d06193528a527c251c34d6b6dfa0f49e81e41bda0b28074856b6c4951b086",
+      "skillPath": "tiktok-shop-inventory/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-listing-optimization": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "7051de916b8932fce504d4cd06c3c041d175cff28680480c93391c8bf54b3850",
+      "skillPath": "tiktok-shop-listing-optimization/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-pricing": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "35fb718e99e6f70362d25f2a6bffc72a9d7b0e31f76c053ed38b65fc518f7664",
+      "skillPath": "tiktok-shop-pricing/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-product-research": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "c39ca197716ee6cb2edd0db25b11fc106296ecc381d8c9d25a570dfc74bd4605",
+      "skillPath": "tiktok-shop-product-research/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-promotions": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "3e45adad44c614eff48872f037fbfe695b5edd7f4727ae0cf3614b72f2b4f2ac",
+      "skillPath": "tiktok-shop-promotions/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-returns": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "b9dc262ed848c5dae78d1c7b46469cf4cec605c18740d667b598902082f44828",
+      "skillPath": "tiktok-shop-returns/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-reviews": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "218925020a76b029d4e2f7c1990eb2f70a771968f4567a0510e6b5da79d555ed",
+      "skillPath": "tiktok-shop-reviews/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-seller-guide": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "7cded6782584c5476d8a962e86529fb57d051191653e1c0d8f797bbd01700353",
+      "skillPath": "tiktok-shop-seller-guide/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-shipping": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "a620dea5d7ed46e50b98240eacad865a88dbbb1833fb91f983213606a3637847",
+      "skillPath": "tiktok-shop-shipping/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-trending-products": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "d100489dcb229cf76d0cee9b2e32ac860fc613d8675057b7ef822b9513b3b32f",
+      "skillPath": "tiktok-shop-trending-products/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "walmart-listing-optimization": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "ce6e014fc862893c652daae1f7a8893489ab15f8cb0207a295845bc50d5c77c3",
+      "skillPath": "walmart-listing-optimization/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    },
+    "warehouse-optimization": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "c99972e346775d0fee132b9dc67f73bf6ecb811a18780eaf7324bef98f9b7374",
+      "skillPath": "warehouse-optimization/SKILL.md",
+      "source": "nexscope-ai/ecommerce-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
