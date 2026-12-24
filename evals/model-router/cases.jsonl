@@ -1,0 +1,30 @@
+{"task": "List tomorrow's meetings with their start times.", "expected": "haiku"}
+{"task": "Count how many of the 4,000 rows in this order export have status 'Returned'.", "expected": "haiku"}
+{"task": "Rename these 60 product photos to match the SKU list I pasted.", "expected": "haiku"}
+{"task": "Translate 'Your order has shipped' into Hindi and Tamil.", "expected": "haiku"}
+{"task": "Convert this price list from a table into CSV.", "expected": "haiku"}
+{"task": "Label each of today's emails as customer, supplier or spam.", "expected": "haiku"}
+{"task": "Copy the invoice number, date and total from each of these 25 invoice PDFs into a sheet.", "expected": "haiku"}
+{"task": "Find every phone number in this contract and list them.", "expected": "haiku"}
+{"task": "Sort these 300 legal case names alphabetically and remove duplicates.", "expected": "haiku"}
+{"task": "Tell me which posts scheduled for this week have no image attached.", "expected": "haiku"}
+{"task": "Write a friendly reply to a customer whose parcel arrived two days late.", "expected": "sonnet"}
+{"task": "Write three Instagram captions for the new millet cookies using our approved product facts.", "expected": "sonnet"}
+{"task": "Add a contact form with email validation to our website.", "expected": "sonnet"}
+{"task": "Summarise last month's sales by product and explain the main changes in half a page.", "expected": "sonnet"}
+{"task": "Draft a job advert for a warehouse assistant.", "expected": "sonnet"}
+{"task": "Check these 10 captions against our written brand checklist and note which items fail.", "expected": "sonnet"}
+{"task": "Prepare the GST invoice for this confirmed order and record it in the books.", "expected": "sonnet"}
+{"task": "Turn this meeting transcript into minutes with action items and owners.", "expected": "sonnet"}
+{"task": "Fix the broken mobile menu on the product page.", "expected": "sonnet"}
+{"task": "Write a polite payment reminder for an invoice that is 15 days overdue.", "expected": "sonnet"}
+{"task": "Can we print 'helps control diabetes' on the millet mix label?", "expected": "opus"}
+{"task": "Should we take the 40 lakh bank loan or sell 10% of the company to fund the new unit?", "expected": "opus"}
+{"task": "Review this distributor agreement and tell me which clauses put us at risk.", "expected": "opus"}
+{"task": "Decide which two of our five brands to stop investing in next year.", "expected": "opus"}
+{"task": "Create the tone-of-voice and visual style guide for our new brand from scratch.", "expected": "opus"}
+{"task": "Is 'India's No. 1 healthy snack' okay in an ad if we only have our own survey?", "expected": "opus"}
+{"task": "Research five export markets using trade data, regulations and competitor reports, then recommend one.", "expected": "opus"}
+{"task": "A former partner sent a legal notice claiming our trademark. What are our options?", "expected": "opus"}
+{"task": "Set next quarter's strategy given falling margins and a new competitor.", "expected": "opus"}
+{"task": "Should we give this dealer 90 days' credit, given their accounts and payment history?", "expected": "opus"}
