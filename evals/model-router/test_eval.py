@@ -1,6 +1,6 @@
 import unittest
 
-from eval import load_cases, parse_choice, summarize
+from eval import build_prompt, load_cases, parse_choice, summarize
 
 
 class ParseChoice(unittest.TestCase):
@@ -18,6 +18,13 @@ class ParseChoice(unittest.TestCase):
 
     def test_rejects_answer_naming_no_model(self):
         self.assertIsNone(parse_choice("I need more detail"))
+
+
+class BuildPrompt(unittest.TestCase):
+    def test_routing_question_comes_after_the_task(self):
+        # Without this the router sometimes does the task instead of routing it.
+        prompt = build_prompt("Count the rows.")
+        self.assertLess(prompt.index("Count the rows."), prompt.index("Do not do the task"))
 
 
 class Summarize(unittest.TestCase):

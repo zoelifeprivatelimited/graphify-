@@ -13,7 +13,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 MODELS = ["haiku", "sonnet", "opus"]  # cheapest first
 INSTRUCTION = (
-    "\n\nThe user message describes a task. Do not do the task. "
+    "Do not do the task above or ask for its files. Only decide which model should run it. "
     "First write one short sentence saying which table row fits best. "
     "Then, on the last line, write only the model that should run it: haiku, sonnet or opus."
 )
@@ -21,6 +21,10 @@ INSTRUCTION = (
 
 def load_cases():
     return [json.loads(line) for line in (HERE / "cases.jsonl").read_text().splitlines() if line]
+
+
+def build_prompt(task):
+    return f"<task>{task}</task>\n\n{INSTRUCTION}"
 
 
 def parse_choice(text):
@@ -47,9 +51,9 @@ def ask(skill, task, model):
     # Empty folder, no tools and no settings: only the skill text affects the answer.
     with tempfile.TemporaryDirectory() as cwd:
         run = subprocess.run(
-            ["claude", "-p", f"<task>{task}</task>", "--model", model, "--tools", "",
+            ["claude", "-p", build_prompt(task), "--model", model, "--tools", "",
              "--strict-mcp-config", "--setting-sources", "", "--no-session-persistence",
-             "--output-format", "json", "--system-prompt", skill + INSTRUCTION],
+             "--output-format", "json", "--system-prompt", skill],
             capture_output=True, text=True, timeout=120, cwd=cwd, stdin=subprocess.DEVNULL,
         )
     if run.returncode:
@@ -74,7 +78,8 @@ def main():
     for case, (text, _) in zip(cases, replies):
         pairs.append((case["expected"], parse_choice(text)))
         if pairs[-1][0] != pairs[-1][1]:
-            print(f"MISS want {case['expected']}, got {pairs[-1][1]}: {case['task']}\n     {' '.join(text.split())[:160]}")
+            print(f"MISS want {case['expected']}, got {pairs[-1][1]}: {case['task']}")
+            print(f"     {' '.join(text.split())[:160]}")
     print(json.dumps(summarize(pairs)))
     print(f"list-price cost: ${sum(cost for _, cost in replies):.4f}")
 
